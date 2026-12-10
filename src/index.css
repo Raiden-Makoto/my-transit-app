@@ -61,6 +61,11 @@
   box-sizing: border-box;
 }
 
+/* Darken the base tiles while preserving the colors of transit overlays. */
+.dark .basemap-tiles {
+  filter: invert(1) hue-rotate(180deg) brightness(0.85);
+}
+
 /* Dark-mode treatment for Leaflet's own chrome (attribution + popups). */
 .dark .leaflet-control-attribution {
   background: rgba(42, 42, 46, 0.8);

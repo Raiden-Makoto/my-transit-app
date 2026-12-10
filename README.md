@@ -134,4 +134,4 @@ transit-app/
 - Routing & realtime: [OpenTripPlanner](https://www.opentripplanner.org/) with
   TransLink GTFS / GTFS-Realtime.
 - Geocoding: [Photon](https://photon.komoot.io/) (OpenStreetMap data).
-- Map tiles: [CARTO](https://carto.com/) / [OpenStreetMap](https://www.openstreetmap.org/copyright).
+- Map tiles: [OpenStreetMap](https://www.openstreetmap.org/copyright).
